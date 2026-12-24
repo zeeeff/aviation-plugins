@@ -1,5 +1,7 @@
 # Aviation Routes 0.5.7, TAK Product Center signed
 
+**There is a [newer build of 0.5.7](../tpc-signed-0.5.7-dec23) from December 23.**
+
 `AviationRoutes-0.5.7-tpc-signed.apk` is Aviation Routes 0.5.7 built and
 signed by the TAK Product Center third-party plugin pipeline (signer: "TAK
 Product Center ATAK Untrusted Plugin Release").

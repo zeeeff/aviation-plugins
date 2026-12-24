@@ -96,9 +96,11 @@ which aircraft the LZ dropper offers, VI box, Experimental (VI).
 1. Requires **ATAK-CIV 5.8**. Two builds:
    - The APK on the Releases page is signed with the SDK development key and
      loads only in the **developer build** of ATAK (from the ATAK-CIV 5.8 SDK).
-   - [aviation-routes/tpc-signed-0.5.7](aviation-routes/tpc-signed-0.5.7) has
-     version 0.5.7 signed by the TAK Product Center, for **release ATAK**
-     (for example the Play Store build). The older
+   - [aviation-routes/tpc-signed-0.5.7-dec23](aviation-routes/tpc-signed-0.5.7-dec23)
+     has the newest build of version 0.5.7 (December 23) signed by the TAK
+     Product Center, for **release ATAK** (for example the Play Store build).
+     The older
+     [first 0.5.7](aviation-routes/tpc-signed-0.5.7),
      [tpc-signed-0.5.5.1](aviation-routes/tpc-signed-0.5.5.1),
      [tpc-signed-0.5.5](aviation-routes/tpc-signed-0.5.5),
      [tpc-signed-0.5.4](aviation-routes/tpc-signed-0.5.4),
