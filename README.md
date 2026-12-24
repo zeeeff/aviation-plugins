@@ -3,6 +3,17 @@
 Plugin downloads (APKs) for ATAK-CIV. Releases are tagged
 `<plugin>-v<version>`. Source code is kept elsewhere.
 
+<!-- newest builds: written by build_watch.py -->
+## Newest signed builds of Aviation Routes
+
+| For | Version | Added | APK |
+|---|---|---|---|
+| ATAK 5.8 | 0.5.8 (code 24) | December 24, 2026 | [Download](https://github.com/zeeeff/aviation-plugins/raw/main/aviation-routes/tpc-signed-0.5.8-code24-atak-5.8/AviationRoutes-0.5.8-code24-atak-5.8-tpc-signed.apk) |
+
+Signed by the TAK Product Center, for release ATAK (for example the Play
+Store build). Pick the row that matches your ATAK version.
+<!-- end of newest builds -->
+
 ## Aviation Routes
 
 Route planning, fuel range rings, landing zones, vehicle interdiction and
