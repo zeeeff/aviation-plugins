@@ -8,7 +8,7 @@ Plugin downloads (APKs) for ATAK-CIV. Releases are tagged
 
 | For | Version | Added | APK |
 |---|---|---|---|
-| ATAK 5.8 | 0.5.8 (code 24) | December 24, 2026 | [Download](https://github.com/zeeeff/aviation-plugins/raw/main/aviation-routes/tpc-signed-0.5.8-code24-atak-5.8/AviationRoutes-0.5.8-code24-atak-5.8-tpc-signed.apk) |
+| ATAK 5.8 | 0.5.9 (code 25) | December 25, 2026 | [Download](https://github.com/zeeeff/aviation-plugins/raw/main/aviation-routes/tpc-signed-0.5.9-code25-atak-5.8/AviationRoutes-0.5.9-code25-atak-5.8-tpc-signed.apk) |
 | ATAK 5.6 | 0.5.9 (code 25) | December 25, 2026 | [Download](https://github.com/zeeeff/aviation-plugins/raw/main/aviation-routes/tpc-signed-0.5.9-code25-atak-5.6/AviationRoutes-0.5.9-code25-atak-5.6-tpc-signed.apk) |
 
 Signed by the TAK Product Center, for release ATAK (for example the Play
